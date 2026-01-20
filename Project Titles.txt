@@ -1,0 +1,23 @@
+SkillCraft-Web-Development-Internship
+│
+├── Task-01-Responsive-Landing-Page
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── Task-02-Calculator-Web-App
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── Task-03-Tic-Tac-Toe
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── Task-04-ToDo-Web-App
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── README.md   (optional – I can help)
